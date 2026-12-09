@@ -206,10 +206,16 @@ Deployed a complete **LAMP (Linux, Apache, MariaDB, PHP)** stack on an **AWS EC2
 
 ## Certifications
 
-<a href="YOUR_CREDLY_BADGE_LINK">
+
+<a href="https://www.credly.com/badges/9e52c61d-2336-4322-bf8d-db7c7570e6de/public_url">
+  <img src="assets/aws-saa-cert-badge.png" width="120" alt="AWS Certified Solutions Architect - Associate">
+</a>
+**AWS Certified Solutions Architect – Associate (SAA-C03)** · Amazon Web Services · [Verify on Credly](https://www.credly.com/badges/9e52c61d-2336-4322-bf8d-db7c7570e6de/public_url)
+
+ 
+<a href="https://www.credly.com/badges/b73b24e8-8457-486d-b430-686f91a4047f/public_url">
   <img src="assets/lfs158-badge.png" width="120" alt="LFS158: Introduction to Kubernetes - The Linux Foundation">
 </a>
-
 **LFS158: Introduction to Kubernetes** · The Linux Foundation · [Verify on Credly](https://www.credly.com/badges/b73b24e8-8457-486d-b430-686f91a4047f/public_url)
 
 ---
